@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Последний узел — проверка озвучки</title>
+<style>
+  :root { --bg:#0e1420; --card:#172033; --ink:#e8edf7; --mut:#93a1bd; --cyan:#35f2ff; --pink:#ff3f8e; --line:#263252; --warn:#ffcf5c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; color:var(--ink); background:linear-gradient(#0b101c,#101a2e 60%,#0e1420) fixed; }
+  .wrap { max-width:760px; margin:0 auto; padding:18px 14px 60px; }
+  h1 { font-size:26px; margin:10px 0 4px; color:var(--cyan); }
+  h2 { font-size:20px; margin:30px 0 10px; color:var(--cyan); }
+  .sub { color:var(--mut); margin-top:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin:10px 0; }
+  .file { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin:14px 0; }
+  .fhead { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; margin-bottom:10px; }
+  .fhead b { font-size:16px; }
+  audio { height:36px; max-width:100%; }
+  .lines { display:grid; gap:8px; }
+  .line { display:grid; grid-template-columns:auto 1fr; gap:2px 12px; background:#101828; border:1px solid var(--line); border-radius:10px; padding:8px 10px; }
+  .num { grid-row:span 3; font-size:22px; font-weight:800; color:var(--cyan); min-width:2ch; }
+  .when { font-size:11px; letter-spacing:.05em; text-transform:uppercase; color:var(--mut); }
+  .text { font-size:15px; font-weight:600; }
+  .how { font-size:12.5px; color:var(--mut); }
+  .warn { background:#2a2410; border:1px dashed var(--warn); color:var(--warn); border-radius:10px; padding:6px 10px; font-size:13px; margin-bottom:8px; }
+  .missing { border:1px dashed var(--pink); }
+  .answer { background:#0f2233; border:2px dashed var(--cyan); border-radius:14px; padding:14px 16px; margin-top:26px; }
+  .answer b { color:var(--cyan); }
+  code { background:rgba(53,242,255,.12); border-radius:6px; padding:1px 6px; }
+  small.mut { color:var(--mut); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Последний узел — финальная озвучка</h1>
+<p class="sub">Проверка записей перед тем, как вшивать в игру. У каждого файла подписаны реплики,
+которые должны в нём звучать (номер — как в сценарии для актёров). Слушай и сверяй с текстом.</p>
+
+<h2>Лира · 22 файла</h2>
+<p class="sub">Сценарий — 65 реплик: 1–12 обучение, 13–17 вступления меню, 18–48 сюжет, 49–65 ролики.</p>
+
+<div class="file"><div class="fhead"><b>Реплика 1</b><audio controls preload="none" src="voice/lira_01.m4a"></audio></div><div class="lines"><div class="line"><div class="num">1</div>
+      <div class="when">Обучение · первая фраза игры</div>
+      <div class="text">«Это ядро узла. Враги идут к нему — твоя задача их не пустить.»</div>
+      <div class="how">Знакомство: спокойно, уверенно, чуть теплее обычного.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 2</b><audio controls preload="none" src="voice/lira_02.m4a"></audio></div><div class="lines"><div class="line"><div class="num">2</div>
+      <div class="when">Обучение · камера</div>
+      <div class="text">«Осмотрись: двигай камеру стрелками или тащи её зажатой ПКМ / СКМ. V — назад к ядру.»</div>
+      <div class="how">«ПКМ / СКМ» — «правой или средней кнопкой мыши», «V» — «вэ». Легко, как подсказку.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 3</b><audio controls preload="none" src="voice/lira_03.m4a"></audio></div><div class="lines"><div class="line"><div class="num">3</div>
+      <div class="when">Обучение · дорога</div>
+      <div class="text">«Враги идут только по дороге — вот по этой. Строить на ней нельзя, только рядом.»</div>
+      <div class="how">«Вот по этой» — как будто показываешь пальцем.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 4</b><audio controls preload="none" src="voice/lira_04.m4a"></audio></div><div class="lines"><div class="line"><div class="num">4</div>
+      <div class="when">Обучение · выбор турели</div>
+      <div class="text">«Возьми автотурель — первая кнопка внизу или клавиша 1.»</div>
+      <div class="how">«1» — «один». Деловито.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 5</b><audio controls preload="none" src="voice/lira_05.m4a"></audio></div><div class="lines"><div class="line"><div class="num">5</div>
+      <div class="when">Обучение · постройка</div>
+      <div class="text">«Выбери любую зелёную клетку и кликни — там встанет турель. Ближе к дороге — она достанет больше врагов.»</div>
+      <div class="how">Вторая фраза — совет, с лёгкой хитрецой.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 6</b><audio controls preload="none" src="voice/lira_06.m4a"></audio></div><div class="lines"><div class="line"><div class="num">6</div>
+      <div class="when">Обучение · улучшение</div>
+      <div class="text">«Выдели турель кликом и нажми «Улучшить» — она станет сильнее.»</div>
+      <div class="how">Ровно; «Улучшить» — как название кнопки.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 7</b><audio controls preload="none" src="voice/lira_07.m4a"></audio></div><div class="lines"><div class="line"><div class="num">7</div>
+      <div class="when">Обучение · герой</div>
+      <div class="text">«Это твой герой. WASD — бег, Q — способность. Камера пойдёт за ним.»</div>
+      <div class="how">«WASD» — «васд», одним словом; «Q» — «кью».</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 8</b><audio controls preload="none" src="voice/lira_08.m4a"></audio></div><div class="lines"><div class="line"><div class="num">8</div>
+      <div class="when">Обучение · перед первой волной</div>
+      <div class="text">«Всё готово. Вызывай волну — большая кнопка справа внизу или Space.»</div>
+      <div class="how">«Space» — «пробел». С лёгким азартом: сейчас начнётся.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 9</b><audio controls preload="none" src="voice/lira_09.m4a"></audio></div><div class="lines"><div class="line"><div class="num">9</div>
+      <div class="when">Если турель поставили далеко от дороги</div>
+      <div class="text">«Эта турель далеко от дороги — не достанет. Её можно продать в панели и поставить ближе.»</div>
+      <div class="how">Мягко, без упрёка — дружеский совет.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 10</b><audio controls preload="none" src="voice/lira_10.m4a"></audio></div><div class="lines"><div class="line"><div class="num">10</div>
+      <div class="when">Подсказка · первая задача на карте</div>
+      <div class="text">«На карте загорелась задача для героя. Круг на земле — её зона, стрелка у края экрана ведёт к ней. Отведи героя туда: платят валютой на исследования.»</div>
+      <div class="how">Первая фраза — с интересом, как новость.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Новая запись 12</b><audio controls preload="none" src="voice/lira_new12.m4a"></audio></div><div class="warn">⚠ Имя диктофонное — по идее это реплика 11 (проверь текст ниже при прослушке).</div><div class="lines"><div class="line"><div class="num">11</div>
+      <div class="when">Подсказка · энергия кончается</div>
+      <div class="text">«Рядом с кредитами — энергия сети. Каждая постройка её ест, Реактор даёт ещё. Не хватит — все башни начнут стрелять реже.»</div>
+      <div class="how">Последняя фраза — предупреждение, чуть серьёзнее.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Новая запись 13</b><audio controls preload="none" src="voice/lira_new13.m4a"></audio></div><div class="warn">⚠ Имя диктофонное — по идее это реплика 12 (проверь).</div><div class="lines"><div class="line"><div class="num">12</div>
+      <div class="when">Подсказка · первая ночь</div>
+      <div class="text">«Стемнело. Ночью враги идут на 10% быстрее, а башни бьют до 12% ближе. Днём за каждого врага платят на 15% больше — копи к ночи.»</div>
+      <div class="how">«Стемнело» — тише, с паузой. Проценты словами: «на десять процентов».</div></div></div></div>
+<div class="file"><div class="fhead"><b>Новая запись 14</b><audio controls preload="none" src="voice/lira_new14.m4a"></audio></div><div class="warn">⚠ Имя диктофонное — по идее это реплика 13, длинная про архив (проверь).</div><div class="lines"><div class="line"><div class="num">13</div>
+      <div class="when">Вступление · архив «Вертикали» (меню)</div>
+      <div class="text">«Архив «Вертикали». Доступ я… одолжила. Файлы зашифрованы, ключи стоят валюты исследований. Новые файлы появляются по ходу сюжета: досье на мутантов, личные дела, записи одного доктора. Только никому не рассказывай, ладно?»</div>
+      <div class="how">Заговорщицки, вполголоса; после «я…» — пауза, «одолжила» — с улыбкой. Последняя фраза — шутливо-серьёзно.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 14</b><audio controls preload="none" src="voice/lira_14.m4a"></audio></div><div class="lines"><div class="line"><div class="num">14</div>
+      <div class="when">Вступление · исследования (меню сюжета)</div>
+      <div class="text">«Три независимых корпуса: Арсенал открывает новые башни, Полигон усиливает уже стоящие, Нейролаб — самого героя. Лом нужен Арсеналу — на новые постройки. Комплектующие — Полигону и Нейролабу. Разведданные открывают дальние уровни, Прототипы — самые редкие. Лишнее меняй на чёрном рынке внизу слева. Всю валюту приносят контракты и полевые задачи в бою.»</div>
+      <div class="how">Как экскурсия: деловито, без спешки, названия корпусов — чуть выделить.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 15;16</b><audio controls preload="none" src="voice/lira_15_16.m4a"></audio></div><div class="lines"><div class="line"><div class="num">15</div>
+      <div class="when">Вступление · контракты (перед боем)</div>
+      <div class="text">«Необязательный риск на всю смену: берёшь заказ — выполнить его должен герой или сама оборона, а плата идёт валютой на исследования. Провал миссии проваливает и контракт — можно обойтись без них.»</div>
+      <div class="how">Спокойно, честно предупреждает; «можно обойтись без них» — легко, без давления.</div></div>
+<div class="line"><div class="num">16</div>
+      <div class="when">Вступление · снаряжение (перед боем)</div>
+      <div class="text">«Расходники на один бой: пассивные работают сразу, активные — кнопкой в бою, Z и E. Берёшь до двух, платишь ломом и прототипами — их после Арсенала всё равно девать некуда. Не потратил — сгорело.»</div>
+      <div class="how">Бодро, по делу. Буквы клавиш — по-английски: «зет» и «и». «Не потратил — сгорело» — с усмешкой.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 17;18</b><audio controls preload="none" src="voice/lira_17_18.m4a"></audio></div><div class="lines"><div class="line"><div class="num">17</div>
+      <div class="when">Вступление · валюты (первый бой)</div>
+      <div class="text">«Кредиты — деньги на постройку и улучшения: капают за убитых врагов и за досрочный вызов волны, только на эту миссию. Энергию почти каждая постройка тратит, Реактор добавляет; не хватает — все постройки стреляют реже. Валюта исследований — лом, комплектующие, разведданные, прототипы: их дают полевые задачи героя и контракты, они копятся между миссиями и тратятся в комнате исследований.»</div>
+      <div class="how">Ровно, как короткий инструктаж; три части — с паузами между ними.</div></div>
+<div class="line"><div class="num">18</div>
+      <div class="when">Миссия 1 «Обучение» · победа, экран итогов</div>
+      <div class="text">«Смена закрыта. Добро пожаловать в «Вертикаль», оператор. Завтра вас ждет первая миссия.»</div>
+      <div class="how">Тепло, с облегчением — первая смена позади.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 19;20</b><audio controls preload="none" src="voice/lira_19_20.m4a"></audio></div><div class="lines"><div class="line"><div class="num">19</div>
+      <div class="when">Миссия 2 «Ржавый Причал» · начало боя</div>
+      <div class="text">«Шныры — мусорщики из Разлома. Голодные и глупые. Держи линию, остальное я подскажу.»</div>
+      <div class="how">Деловито, с лёгкой иронией на «голодные и глупые».</div></div>
+<div class="line"><div class="num">20</div>
+      <div class="when">Миссия 2 «Ржавый Причал» · после 3-й волны</div>
+      <div class="text">«Неплохо для первого дня. Шесть операторов до тебя так ровно не стояли.»</div>
+      <div class="how">С улыбкой — похвала.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплики 21–29</b><audio controls preload="none" src="voice/lira_21_29.m4a"></audio></div><div class="lines"><div class="line"><div class="num">21</div>
+      <div class="when">Миссия 2 «Ржавый Причал» · победа, экран итогов</div>
+      <div class="text">«Причал чист. Первый узел — твой.»</div>
+      <div class="how">Коротко, довольна.</div></div>
+<div class="line"><div class="num">22</div>
+      <div class="when">Миссия 3 «Периметр-12» · после 4-й волны</div>
+      <div class="text">«Помехи. Разлом рядом — эфир шумит. Не обращай внимания.»</div>
+      <div class="how">Чуть торопливо, отмахивается — сама не уверена.</div></div>
+<div class="line"><div class="num">23</div>
+      <div class="when">Миссия 3 «Периметр-12» · победа, экран итогов</div>
+      <div class="text">«Странно. Канал защищён ключом «Вертикали». Помехам там неоткуда взяться.»</div>
+      <div class="how">Задумчиво, тише.</div></div>
+<div class="line"><div class="num">24</div>
+      <div class="when">Миссия 4 «Слепой канал» · после 3-й волны</div>
+      <div class="text">«Кто на канале? Назовись. …Тишина. Оператор, держи узел, я отслеживаю сигнал.»</div>
+      <div class="how">«Кто на канале? Назовись» — резко, требовательно. «…Тишина» — после паузы. Конец — собранно.</div></div>
+<div class="line"><div class="num">25</div>
+      <div class="when">Миссия 4 «Слепой канал» · победа, экран итогов</div>
+      <div class="text">«Сигнал идёт не снаружи. Он внутри нашей сети.»</div>
+      <div class="how">Тихо, тревожно.</div></div>
+<div class="line"><div class="num">26</div>
+      <div class="when">Миссия 5 «Литейный Разлом» · победа, экран итогов</div>
+      <div class="text">«Я доложила наверх. Ответ: «Продолжайте смену». И больше ни слова.»</div>
+      <div class="how">С горечью; «И больше ни слова» — сухо.</div></div>
+<div class="line"><div class="num">27</div>
+      <div class="when">Миссия 6 «Восходящий хаб» · начало боя</div>
+      <div class="text">«На этих тварях чипы. Серийные номера «Вертикали». Этого не может быть.»</div>
+      <div class="how">Растерянно; «Этого не может быть» — почти шёпотом.</div></div>
+<div class="line"><div class="num">28</div>
+      <div class="when">Миссия 6 «Восходящий хаб» · после 6-й волны</div>
+      <div class="text">«Если он ведёт их через чипы… он сидит в нашей сети. Прямо рядом с нами.»</div>
+      <div class="how">Медленно, до неё доходит.</div></div>
+<div class="line"><div class="num">29</div>
+      <div class="when">Миссия 7 «Ярусный обвод» · победа, экран итогов</div>
+      <div class="text">«Он знает маршрут волны раньше, чем наши сенсоры. Значит, видит и твои башни.»</div>
+      <div class="how">Напряжённо, по делу.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплика 31</b><audio controls preload="none" src="voice/lira_31.m4a"></audio></div><div class="lines"><div class="line"><div class="num">31</div>
+      <div class="when">Миссия 8 «Рыночный улей» · после 6-й волны</div>
+      <div class="text">«…Откуда он знает моё имя?»</div>
+      <div class="how">Шок, тихо, почти себе.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплики 35–43</b><audio controls preload="none" src="voice/lira_35_43.m4a"></audio></div><div class="lines"><div class="line"><div class="num">35</div>
+      <div class="when">Миссия 10 «Пограничный створ» · победа, экран итогов</div>
+      <div class="text">«Нашла. Проект «Игла: Разлом». Руководитель — доктор Векшин. Пропал при первом вскрытии, десять лет назад.»</div>
+      <div class="how">Взволнованно, чуть быстрее — нашла. «Векшин» — ударение на «Ве́».</div></div>
+<div class="line"><div class="num">36</div>
+      <div class="when">Миссия 11 «Прибрежный разлив» · после 7-й волны</div>
+      <div class="text">«Глушу его частоту. …Не глушится.»</div>
+      <div class="how">Первая фраза — твёрдо, после паузы «Не глушится» — испуганно.</div></div>
+<div class="line"><div class="num">37</div>
+      <div class="when">Миссия 12 «Насосный рубеж» · начало боя</div>
+      <div class="text">«Оператор, я должна сказать. Векшин был моим руководителем. Я была в лаборатории в тот день.»</div>
+      <div class="how">Тяжело, медленно — признание. «Векшин» — ударение на «Ве́».</div></div>
+<div class="line"><div class="num">38</div>
+      <div class="when">Миссия 12 «Насосный рубеж» · победа, экран итогов</div>
+      <div class="text">«Протокол требовал закрыть шлюз. Я выполнила протокол. Десять лет повторяю себе это.»</div>
+      <div class="how">Глухо, через силу; последняя фраза почти шёпотом.</div></div>
+<div class="line"><div class="num">39</div>
+      <div class="when">Миссия 13 «Голое поле» · после 8-й волны</div>
+      <div class="text">«Не слушай его. Держи узел — сейчас важно только это.»</div>
+      <div class="how">Твёрдо, собранно — держит себя и оператора.</div></div>
+<div class="line"><div class="num">40</div>
+      <div class="when">Миссия 14 «Хаб полночи» · начало боя</div>
+      <div class="text">«Новая порода. Чипов на них нет — ни наших, ни чьих-то ещё.»</div>
+      <div class="how">Настороженно.</div></div>
+<div class="line"><div class="num">41</div>
+      <div class="when">Миссия 14 «Хаб полночи» · после 9-й волны</div>
+      <div class="text">«Если он их не держит… тогда чего он хочет на самом деле?»</div>
+      <div class="how">Тихо, думает вслух.</div></div>
+<div class="line"><div class="num">42</div>
+      <div class="when">Миссия 15 «Шлюз Разлома» · начало боя</div>
+      <div class="text">«Тот самый шлюз. Я не была здесь десять лет.»</div>
+      <div class="how">Глухо, с паузами.</div></div>
+<div class="line"><div class="num">43</div>
+      <div class="when">Миссия 15 «Шлюз Разлома» · после 6-й волны</div>
+      <div class="text">«Помню. Каждую ночь.»</div>
+      <div class="how">Коротко, сдавленно.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплики 44–50?</b><audio controls preload="none" src="voice/lira_44_50.m4a"></audio></div><div class="warn">⚠ Имя файла битое («-49-50»). По длине (3,5 мин) похоже на семь реплик 44–50 — проверь первую и последнюю.</div><div class="lines"><div class="line"><div class="num">44</div>
+      <div class="when">Миссия 15 «Шлюз Разлома» · после 11-й волны</div>
+      <div class="text">«Оператор. Чип «Вертикали» стоит в каждом жителе города. Умрет Ядро — умрут все.»</div>
+      <div class="how">Очень серьёзно и медленно — каждое слово весит.</div></div>
+<div class="line"><div class="num">45</div>
+      <div class="when">Миссия 16 «Игла-Вертикаль» · начало боя</div>
+      <div class="text">««Вертикаль» эвакуирует верхние этажи. Нас в списке нет.»</div>
+      <div class="how">Горько, с сарказмом.</div></div>
+<div class="line"><div class="num">46</div>
+      <div class="when">Миссия 16 «Игла-Вертикаль» · после 10-й волны</div>
+      <div class="text">«Пусть бросили. Я — не брошу. Держим.»</div>
+      <div class="how">Решительно и тепло — главная фраза Лиры.</div></div>
+<div class="line"><div class="num">47</div>
+      <div class="when">Миссия 16 «Игла-Вертикаль» · победа, экран итогов</div>
+      <div class="text">«Он идёт к Ядру. Сам. Последняя смена, оператор.»</div>
+      <div class="how">Сосредоточенно, тихо.</div></div>
+<div class="line"><div class="num">48</div>
+      <div class="when">Миссия 17 «Ядро сети» · появление босса №3</div>
+      <div class="text">«Нет. Мы закроем его сами. Без тебя.»</div>
+      <div class="how">Твёрдо, без колебаний — ответ ему.</div></div>
+<div class="line"><div class="num">49</div>
+      <div class="when">Ролик · пролог (после обучения)</div>
+      <div class="text">«Десять лет назад над городом открылся Разлом.»</div>
+      <div class="how">Начало игры. Спокойно, как рассказ у костра, с паузой после «назад».</div></div>
+<div class="line"><div class="num">50</div>
+      <div class="when">Ролик · пролог (после обучения)</div>
+      <div class="text">«Из него полезли твари. Сначала по одной. Потом — стаями.»</div>
+      <div class="how">«Сначала по одной» — ровно; «Потом — стаями» — тише и тяжелее.</div></div></div></div>
+<div class="file"><div class="fhead"><b>Реплики 51–60</b><audio controls preload="none" src="voice/lira_51_60.m4a"></audio></div><div class="warn">⚠ Проверь, нет ли в конце и финальных реплик 61–65 (отдельного файла под них нет).</div><div class="lines"><div class="line"><div class="num">51</div>
+      <div class="when">Ролик · пролог (после обучения)</div>
+      <div class="text">««Вертикаль» поставила по городу узлы обороны. Каждым управляет оператор.»</div>
+      <div class="how">Деловито, как справка. «Вертикаль» — название корпорации.</div></div>
+<div class="line"><div class="num">52</div>
+      <div class="when">Ролик · пролог (после обучения)</div>
+      <div class="text">«Я — Лира, диспетчер. А оператор теперь ты.»</div>
+      <div class="how">Тепло, с лёгкой улыбкой — знакомство. На «ты» — нажим.</div></div>
+<div class="line"><div class="num">53</div>
+      <div class="when">Ролик · пролог (после обучения)</div>
+      <div class="text">«Твоя задача простая: держать узел до последней волны.»</div>
+      <div class="how">Просто и уверенно, с долей иронии на «простая».</div></div>
+<div class="line"><div class="num">54</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«Проект «Игла: Разлом». Я помню этот гриф.»</div>
+      <div class="how">Тихо, медленно — узнала то, что хотела забыть. «Игла: Разлом» — название проекта.</div></div>
+<div class="line"><div class="num">55</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«Десять лет назад. Лаборатория под башней. Доктор Векшин — мой руководитель.»</div>
+      <div class="how">Воспоминание: ровно, с паузами между фразами. «Векшин» — ударение на «Ве́».</div></div>
+<div class="line"><div class="num">56</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«Он говорил, что за Разломом — энергия на сто лет.»</div>
+      <div class="how">С горькой усмешкой — тогда она в это верила.</div></div>
+<div class="line"><div class="num">57</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«А потом Разлом начал тянуть.»</div>
+      <div class="how">Коротко, с напряжением; после «потом» — пауза.</div></div>
+<div class="line"><div class="num">58</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«Шлюз капсулы закрывается за девяносто секунд. Я закрыла за сорок.»</div>
+      <div class="how">Быстро, на одном дыхании; «за сорок» — тише, с виной.</div></div>
+<div class="line"><div class="num">59</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«Капсула опустела. Разлом ушёл — и забрал его. Мне сказали: он погиб.»</div>
+      <div class="how">Глухо, с паузами между фразами. «Капсула опустела» — почти шёпотом; «и забрал его» — с болью; «Мне сказали: он погиб» — ровно, без эмоций, защищается.</div></div>
+<div class="line"><div class="num">60</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«Оператор. Теперь ты знаешь. Работаем дальше.»</div>
+      <div class="how">Собралась: твёрдо, по-рабочему, но в голосе ещё дрожь.</div></div></div></div>
+
+<h2>Пастырь · дозапись (1 файл)</h2>
+<p class="sub">В игре уже звучат 45 его реплик. Не хватало пяти — по идее они в этом файле (2 минуты):</p>
+<div class="file"><div class="fhead"><b>Дозапись Пастыря</b><audio controls preload="none" src="voice/pastyr_extra.mp3"></audio></div>
+<div class="lines"><div class="line"><div class="num">35</div>
+      <div class="when">Миссия 16 «Игла-Вертикаль» · старт 13-й волны</div>
+      <div class="text">«Наверху пустые кабинеты, оператор. Твоё начальство уже в небе.»</div>
+      <div class="how">С насмешливым сочувствием.</div></div>
+<div class="line"><div class="num">47</div>
+      <div class="when">Ролик · флешбек «Игла: Разлом» (после 10-й миссии)</div>
+      <div class="text">«Я не погиб, Лира. Я ждал.»</div>
+      <div class="how">Голос из прошлого: спокойно, почти ласково. Он ждал её десять лет.</div></div>
+<div class="line"><div class="num">48</div>
+      <div class="when">Ролик · финал (после 17-й миссии)</div>
+      <div class="text">«Лира… Ты всё-таки пришла.»</div>
+      <div class="how">Слабо, удивлённо и с нежностью — он рад её видеть.</div></div>
+<div class="line"><div class="num">49</div>
+      <div class="when">Ролик · финал (после 17-й миссии)</div>
+      <div class="text">«Девяносто секунд… Сегодня ты не спешишь.»</div>
+      <div class="how">Еле слышно, по-человечески, с длинной паузой после «секунд» — снова Векшин. Без упрёка, почти с нежностью: она осталась.</div></div>
+<div class="line"><div class="num">50</div>
+      <div class="when">Ролик · пролог (после обучения)</div>
+      <div class="text">«…оператор… я тебя вижу…»</div>
+      <div class="how">Голос издалека, обрывками — первый раз, когда игрок его слышит. «Ш-ш» не говорить, помехи добавим сами.</div></div></div></div>
+
+<h2>Чего не нашлось отдельными файлами</h2>
+<p class="sub">Эти реплики Лиры я не смог сопоставить ни одному файлу. Возможно, они внутри соседних
+файлов (например, 30 и 32–34 — рядом с 31 или 35–43, а финал 61–65 — в конце файла «51–60»).
+Прослушай края этих файлов, пожалуйста. Если их нет нигде — попросим актрису дозаписать:</p>
+<div class="file missing"><div class="lines"><div class="line"><div class="num">30</div>
+      <div class="when">Миссия 8 «Рыночный улей» · после 2-й волны</div>
+      <div class="text">«Тут был рынок. Я брала здесь лапшу, пока квартал не закрыли.»</div>
+      <div class="how">Тепло, с ностальгией — что-то личное.</div></div>
+<div class="line"><div class="num">32</div>
+      <div class="when">Миссия 9 «Обесточенный узел» · после 3-й волны</div>
+      <div class="text">«Ложь. Реакторы на термояде, это в любом паспорте написано.»</div>
+      <div class="how">Резко, защищается.</div></div>
+<div class="line"><div class="num">33</div>
+      <div class="when">Миссия 9 «Обесточенный узел» · победа, экран итогов</div>
+      <div class="text">«Я открыла спецификации реакторов. «Доступ закрыт». Для меня — закрыт.»</div>
+      <div class="how">«Для меня — закрыт» — тихо, растерянно и обиженно.</div></div>
+<div class="line"><div class="num">34</div>
+      <div class="when">Миссия 10 «Пограничный створ» · после 8-й волны</div>
+      <div class="text">«Ты держишься лучше всех, кто был до тебя. Их было шесть, и ни один не дошёл до этого склада.»</div>
+      <div class="how">Искренне, тепло и с тревогой.</div></div>
+<div class="line"><div class="num">61</div>
+      <div class="when">Ролик · финал (после 17-й миссии)</div>
+      <div class="text">«Ядро держится.»</div>
+      <div class="how">Финал. Устало, с облегчением.</div></div>
+<div class="line"><div class="num">62</div>
+      <div class="when">Ролик · финал (после 17-й миссии)</div>
+      <div class="text">«Я пришла закрыть шлюз. В последний раз.»</div>
+      <div class="how">Спокойно, твёрдо; «в последний раз» — мягче, прощание.</div></div>
+<div class="line"><div class="num">63</div>
+      <div class="when">Ролик · финал (после 17-й миссии)</div>
+      <div class="text">«Сегодня — нет.»</div>
+      <div class="how">Тихо и твёрдо, без слёз — ответ ему. Сразу после его «Сегодня ты не спешишь».</div></div>
+<div class="line"><div class="num">64</div>
+      <div class="when">Ролик · финал (после 17-й миссии)</div>
+      <div class="text">«Сигнал погас. Разлом всё ещё открыт. Но сегодня он молчит.»</div>
+      <div class="how">Тихо, задумчиво, с паузами между фразами.</div></div>
+<div class="line"><div class="num">65</div>
+      <div class="when">Ролик · финал (после 17-й миссии)</div>
+      <div class="text">«Спасибо, оператор. Смена окончена.»</div>
+      <div class="how">Тепло, с улыбкой — последние слова игры. «Смена окончена» — как в конце рабочего дня.</div></div></div></div>
+
+<div class="answer">
+  <b>Что написать мне в ответ:</b>
+  <p style="margin:8px 0">1) «Новые записи 12/13/14» — это реплики 11/12/13? (да/нет, что там на самом деле)<br>
+  2) Файл «-49-50» — это реплики 44–50?<br>
+  3) Есть ли реплики 30, 32–34 и финал 61–65 внутри других файлов (в каком, на какой минуте)?<br>
+  4) Общее качество: голос, шумы, темп — берём или что-то переписать?</p>
+  <small class="mut">После твоего ответа нарежу файлы на отдельные реплики, выберу лучшие дубли,
+  конвертирую и подключу к игре.</small>
+</div>
+
+</div>
+</body>
+</html>
