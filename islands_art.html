@@ -23,6 +23,9 @@
   img { width:100%; border-radius:10px; display:block; background:#0a0f1c; }
   figcaption { font-size:12px; color:var(--mut); text-align:center; margin-top:4px; }
   .strazh { max-width:340px; margin:10px auto 0; }
+  .gen { width:84px; height:84px; border-radius:12px; }
+  .chain { display:grid; grid-template-columns:repeat(6,1fr); gap:8px; }
+  @media (max-width:640px) { .chain { grid-template-columns:repeat(3,1fr); } }
   .answer { background:#0f2233; border:2px dashed var(--cyan); border-radius:14px; padding:14px 16px; margin-top:26px; }
   .answer b { color:var(--cyan); }
 </style>
@@ -36,6 +39,19 @@
 
 <h2>Портрет: Страж</h2>
 <div class="card strazh"><figure><img src="islands_art/strazh.webp" alt="Страж"><figcaption>Новый персонаж глав 19–24</figcaption></figure></div>
+
+<h2>Новые генераторы и их цепочки</h2>
+<p class="sub">Генератор — это предмет на поле: нажимаешь — он даёт вещь первого уровня (тратит заряд, заряды копятся сами).
+Вещи одинакового уровня соединяются в следующую: 1+1=2, 2+2=3 и так далее до 6-го.</p>
+<div class="grid"><div class="card">
+  <div class="head"><img class="gen" src="islands_art/gen_rune.webp" alt="Дольмен">
+  <div><div class="name">Дольмен</div><div class="sub">генератор цепочки «Руны древних» · появляется с острова 13</div></div></div>
+  <div class="chain"><figure><img src="islands_art/rune1.webp" alt="Камешек" loading="lazy"><figcaption>1. Камешек</figcaption></figure><figure><img src="islands_art/rune2.webp" alt="Осколок руны" loading="lazy"><figcaption>2. Осколок руны</figcaption></figure><figure><img src="islands_art/rune3.webp" alt="Начертанная руна" loading="lazy"><figcaption>3. Начертанная руна</figcaption></figure><figure><img src="islands_art/rune4.webp" alt="Печать ветра" loading="lazy"><figcaption>4. Печать ветра</figcaption></figure><figure><img src="islands_art/rune5.webp" alt="Ключ-камень" loading="lazy"><figcaption>5. Ключ-камень</figcaption></figure><figure><img src="islands_art/rune6.webp" alt="Сердце дольмена" loading="lazy"><figcaption>6. Сердце дольмена</figcaption></figure></div>
+</div><div class="card">
+  <div class="head"><img class="gen" src="islands_art/gen_star.webp" alt="Звёздный стол">
+  <div><div class="name">Звёздный стол</div><div class="sub">генератор цепочки «Звёздный стол» · появляется с острова 19</div></div></div>
+  <div class="chain"><figure><img src="islands_art/star1.webp" alt="Звёздная пыль" loading="lazy"><figcaption>1. Звёздная пыль</figcaption></figure><figure><img src="islands_art/star2.webp" alt="Осколок карты" loading="lazy"><figcaption>2. Осколок карты</figcaption></figure><figure><img src="islands_art/star3.webp" alt="Свиток неба" loading="lazy"><figcaption>3. Свиток неба</figcaption></figure><figure><img src="islands_art/star4.webp" alt="Астролябия" loading="lazy"><figcaption>4. Астролябия</figcaption></figure><figure><img src="islands_art/star5.webp" alt="Звёздный глобус" loading="lazy"><figcaption>5. Звёздный глобус</figcaption></figure><figure><img src="islands_art/star6.webp" alt="Око древних" loading="lazy"><figcaption>6. Око древних</figcaption></figure></div>
+</div></div>
 
 <h2>Острова 13–24</h2>
 <div class="grid"><div class="card">
