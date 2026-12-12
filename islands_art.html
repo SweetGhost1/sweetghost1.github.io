@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Острова над облаками — новый арт 1.2</title>
+<style>
+  :root { --bg:#0d1524; --card:#152035; --ink:#eaf0fb; --mut:#93a1bd; --cyan:#4fc3ff; --line:#26345a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; color:var(--ink); background:linear-gradient(#0a1120,#12203a 60%,#0d1524) fixed; }
+  .wrap { max-width:860px; margin:0 auto; padding:18px 14px 60px; }
+  h1 { font-size:26px; margin:10px 0 4px; color:var(--cyan); }
+  h2 { font-size:19px; margin:26px 0 10px; color:var(--cyan); }
+  .sub { color:var(--mut); }
+  .grid { display:grid; gap:14px; margin-top:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
+  .head { display:flex; gap:12px; align-items:center; margin-bottom:8px; }
+  .num { font-size:22px; font-weight:800; color:var(--cyan); min-width:2ch; }
+  .name { font-size:16px; font-weight:700; }
+  .sub2, .head .sub { font-size:12.5px; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  figure { margin:0; }
+  img { width:100%; border-radius:10px; display:block; background:#0a0f1c; }
+  figcaption { font-size:12px; color:var(--mut); text-align:center; margin-top:4px; }
+  .strazh { max-width:340px; margin:10px auto 0; }
+  .answer { background:#0f2233; border:2px dashed var(--cyan); border-radius:14px; padding:14px 16px; margin-top:26px; }
+  .answer b { color:var(--cyan); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Острова над облаками — новый арт (обновление 1.2)</h1>
+<p class="sub">12 новых островов (13–24) и портрет Стража. Для каждого острова две картинки:
+разрушенный (каким его находит Мира) и восстановленный (после чистки). Всё уже в игре.</p>
+
+<h2>Портрет: Страж</h2>
+<div class="card strazh"><figure><img src="islands_art/strazh.webp" alt="Страж"><figcaption>Новый персонаж глав 19–24</figcaption></figure></div>
+
+<h2>Острова 13–24</h2>
+<div class="grid"><div class="card">
+  <div class="head"><span class="num">13</span><div><div class="name">Атласный остров</div><div class="sub">Где начинается карта</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/atlas.webp" alt="Атласный остров" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/atlas_r.webp" alt="Атласный остров — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">14</span><div><div class="name">Висячие ступени</div><div class="sub">Лестница в облаках</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/steps.webp" alt="Висячие ступени" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/steps_r.webp" alt="Висячие ступени — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">15</span><div><div class="name">Сад певчих камней</div><div class="sub">Камни, которые поют</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/sirens.webp" alt="Сад певчих камней" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/sirens_r.webp" alt="Сад певчих камней — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">16</span><div><div class="name">Планетарий</div><div class="sub">Небо в миниатюре</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/orrery.webp" alt="Планетарий" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/orrery_r.webp" alt="Планетарий — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">17</span><div><div class="name">Мосты ветров</div><div class="sub">Тысяча арок над бездной</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/bridges.webp" alt="Мосты ветров" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/bridges_r.webp" alt="Мосты ветров — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">18</span><div><div class="name">Колодец облаков</div><div class="sub">Откуда рождаются облака</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/well.webp" alt="Колодец облаков" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/well_r.webp" alt="Колодец облаков — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">19</span><div><div class="name">Спящий страж</div><div class="sub">Он ждал тысячу лет</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/sleeper.webp" alt="Спящий страж" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/sleeper_r.webp" alt="Спящий страж — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">20</span><div><div class="name">Птичий двор</div><div class="sub">Небесные конюшни древних</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/aviary.webp" alt="Птичий двор" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/aviary_r.webp" alt="Птичий двор — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">21</span><div><div class="name">Колокольня штормов</div><div class="sub">Она звонит перед бурей</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/bells.webp" alt="Колокольня штормов" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/bells_r.webp" alt="Колокольня штормов — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">22</span><div><div class="name">Зеркальное озеро</div><div class="sub">Небо смотрит в себя</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/mirror.webp" alt="Зеркальное озеро" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/mirror_r.webp" alt="Зеркальное озеро — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">23</span><div><div class="name">Трон ветров</div><div class="sub">Зал древних кормчих</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/throne.webp" alt="Трон ветров" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/throne_r.webp" alt="Трон ветров — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div><div class="card">
+  <div class="head"><span class="num">24</span><div><div class="name">Круг ветра</div><div class="sub">Последняя страница карты</div></div></div>
+  <div class="pair">
+    <figure><img src="islands_art/circle.webp" alt="Круг ветра" loading="lazy"><figcaption>разрушенный</figcaption></figure>
+    <figure><img src="islands_art/circle_r.webp" alt="Круг ветра — восстановленный" loading="lazy"><figcaption>восстановленный</figcaption></figure>
+  </div>
+</div></div>
+
+<div class="answer">
+  <b>Если какой-то остров не нравится</b> — напиши номер и что не так, перегенерирую.
+  Если всё ок — остаётся проверить обновление 1.2 на телефоне (APK уже на столе).
+</div>
+
+</div>
+</body>
+</html>
